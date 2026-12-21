@@ -1,0 +1,22 @@
+# ID Card Maker
+
+A single-page staff ID card designer for CR80 card printers such as the Zebra ZC300. It runs entirely in the browser: photos and card details stay on your computer and are never uploaded.
+
+## Use it
+
+Open the live page (see the repository's About link), or download `index.html` and open it in Chrome.
+
+1. In **Quick fill**, type the employee's name and choose their photo.
+2. Add your logo and license details once; the page remembers them on that computer.
+3. Click **Print card**, then **Next person**.
+
+You can also add and arrange text, pictures, rectangles, circles and lines freely, and save a design to a file to reuse on another computer.
+
+## Printing
+
+- Install your card printer's driver on the computer it is connected to.
+- In the print dialog choose the card size (CR80, 3.375 x 2.125 in), 100% scale and no margins.
+- Print one test card before a batch.
+- If the print dialog misbehaves, use **Save as image** (a 300 dpi card-sized PNG) and print that file instead.
+
+Printing has been tested in Chrome.
