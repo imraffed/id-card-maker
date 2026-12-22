@@ -14,7 +14,7 @@ You can also add and arrange text, pictures, rectangles, circles and lines freel
 
 ## Printing
 
-- Install your card printer's driver on the computer it is connected to.
+- Install your card printer's driver on the computer it is connected to. For the ZC300, download it from [Zebra's ZC300 support page](https://www.zebra.com/us/en/support-downloads/printers/card/zc300.html) (Downloads, then Driver); the page also links to it in the top bar.
 - In the print dialog choose the card size (CR80, 3.375 x 2.125 in), 100% scale and no margins.
 - Print one test card before a batch.
 - If the print dialog misbehaves, use **Save as image** (a 300 dpi card-sized PNG) and print that file instead.
